@@ -9,22 +9,22 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    x86_64-linux = "0qvn6zva1xbd9ykgndqv7fawsjcxyrxybnkqsavwp4iwvsmrsdqn";
-    aarch64-linux = "1ncs761m9wnda58z5i2aklay44r5krd9qmn30fvr4v9sncani5an";
-    x86_64-darwin = "02fsrs0xfiqrgnc3zqj3s2sizn2cjahl500z4hs8c7b45i9h9zmi";
-    aarch64-darwin = "18rzq73s82slyki9lql9hz4iv95j8py0wd0m9k2rkd5qj7plqm7v";
+    x86_64-linux = "0gyagidi7vi7n2c0x8xga4pg4wi1q1n4w7czqcgsls09mrwhgdb2";
+    aarch64-linux = "1bhfa9pgfzh4220395457mdsmwxjr7c7rv8qlyfja54l3z7j6f2g";
+    x86_64-darwin = "0gf7m74z7bnab4qk0hxgh8anpqzs8wd7pkyxw3mavq7w6crafwjs";
+    aarch64-darwin = "0p76ff4qzibj9hq815a13cqx7p0hsca86c7hafizhyyycvgbmlpa";
   };
 
   urlMap = {
-    x86_64-linux = "https://github.com/dirstral/dir2mcp/releases/download/v0.11.4/dir2mcp_0.11.4_linux_amd64.tar.gz";
-    aarch64-linux = "https://github.com/dirstral/dir2mcp/releases/download/v0.11.4/dir2mcp_0.11.4_linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/dirstral/dir2mcp/releases/download/v0.11.4/dir2mcp_0.11.4_darwin_amd64.tar.gz";
-    aarch64-darwin = "https://github.com/dirstral/dir2mcp/releases/download/v0.11.4/dir2mcp_0.11.4_darwin_arm64.tar.gz";
+    x86_64-linux = "https://github.com/dirstral/dir2mcp/releases/download/v0.11.5/dir2mcp_0.11.5_linux_amd64.tar.gz";
+    aarch64-linux = "https://github.com/dirstral/dir2mcp/releases/download/v0.11.5/dir2mcp_0.11.5_linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/dirstral/dir2mcp/releases/download/v0.11.5/dir2mcp_0.11.5_darwin_amd64.tar.gz";
+    aarch64-darwin = "https://github.com/dirstral/dir2mcp/releases/download/v0.11.5/dir2mcp_0.11.5_darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "dir2mcp";
-  version = "0.11.4";
+  version = "0.11.5";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
