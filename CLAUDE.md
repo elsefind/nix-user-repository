@@ -3,9 +3,9 @@
 ## Project
 
 `nix-user-repository` is the Nix packaging repo (NUR-style — Nix User Repository) for
-the Dirstral tools. It does not build anything from source: each package is a thin
+the Elsefind tools. It does not build anything from source: each package is a thin
 derivation that fetches a prebuilt release binary from the upstream project's GitHub
-releases and installs it. Upstream lives at <https://github.com/dirstral/dir2mcp>.
+releases and installs it. Upstream lives at <https://github.com/elsefind/dir2mcp>.
 
 ## Repository layout
 
