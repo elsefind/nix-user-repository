@@ -6,7 +6,7 @@ Operational guide for coding agents working in this repository.
 
 ## Project summary
 
-`nix-user-repository` is the Nix packaging repo (NUR-style) for the Dirstral tools. It
+`nix-user-repository` is the Nix packaging repo (NUR-style) for the Elsefind tools. It
 packages prebuilt release binaries — nothing is built from source here. Each package
 `fetchurl`s an upstream GitHub release tarball and installs the binary.
 
