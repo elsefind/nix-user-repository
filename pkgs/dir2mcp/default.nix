@@ -9,22 +9,22 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    x86_64-linux = "0gyagidi7vi7n2c0x8xga4pg4wi1q1n4w7czqcgsls09mrwhgdb2";
-    aarch64-linux = "1bhfa9pgfzh4220395457mdsmwxjr7c7rv8qlyfja54l3z7j6f2g";
-    x86_64-darwin = "0gf7m74z7bnab4qk0hxgh8anpqzs8wd7pkyxw3mavq7w6crafwjs";
-    aarch64-darwin = "0p76ff4qzibj9hq815a13cqx7p0hsca86c7hafizhyyycvgbmlpa";
+    x86_64-linux = "132kkan2c81dr7ng813wnnhjni62hk5i4csdha91cl3fl7qfa818";
+    aarch64-linux = "1gckxx4ypclb8xvdk9ih3jyc6q3982lsgnc5amglilbmlivz0sqm";
+    x86_64-darwin = "0n0cmbx6l0cqp5hsgam58q6ir7524mfwskfidcp513xpkmi8zb81";
+    aarch64-darwin = "1b5y5q17pfflfyz7fki10hd5chm0g8zmacxmblr9675frn73ahaq";
   };
 
   urlMap = {
-    x86_64-linux = "https://github.com/dirstral/dir2mcp/releases/download/v0.11.5/dir2mcp_0.11.5_linux_amd64.tar.gz";
-    aarch64-linux = "https://github.com/dirstral/dir2mcp/releases/download/v0.11.5/dir2mcp_0.11.5_linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/dirstral/dir2mcp/releases/download/v0.11.5/dir2mcp_0.11.5_darwin_amd64.tar.gz";
-    aarch64-darwin = "https://github.com/dirstral/dir2mcp/releases/download/v0.11.5/dir2mcp_0.11.5_darwin_arm64.tar.gz";
+    x86_64-linux = "https://github.com/elsefind/dir2mcp/releases/download/v0.12.0/dir2mcp_0.12.0_linux_amd64.tar.gz";
+    aarch64-linux = "https://github.com/elsefind/dir2mcp/releases/download/v0.12.0/dir2mcp_0.12.0_linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/elsefind/dir2mcp/releases/download/v0.12.0/dir2mcp_0.12.0_darwin_amd64.tar.gz";
+    aarch64-darwin = "https://github.com/elsefind/dir2mcp/releases/download/v0.12.0/dir2mcp_0.12.0_darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "dir2mcp";
-  version = "0.11.5";
+  version = "0.12.0";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
@@ -43,7 +43,7 @@ stdenvNoCC.mkDerivation {
 
   meta = {
     description = "Deploy any local directory as an MCP knowledge server with indexing, retrieval, and citations (lean binary).";
-    homepage = "https://github.com/dirstral/dir2mcp";
+    homepage = "https://github.com/elsefind/dir2mcp";
     license = lib.licenses.mit;
 
     sourceProvenance = [ lib.sourceTypes.binaryNativeCode ];
